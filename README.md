@@ -39,10 +39,10 @@ The system is divided into two main layers:
   
 ### 💻 Frontend — React  
   
-   Built with React (JavaScript)
-   Uses @microsoft/signalr for real-time communication
-   Functional, responsive layout with CSS
-   Focus on clarity and usability rather than visual design
+    Built with React (JavaScript)
+    Uses @microsoft/signalr for real-time communication
+    Functional, responsive layout with CSS
+    Focus on clarity and usability rather than visual design
 
   
 ### 🗄️ Database (SQL Server)  
