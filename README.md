@@ -1,6 +1,8 @@
 
 
 # 💬 Chatty — Real-Time Chat Web App  
+
+![Chat Screen](./frontend/chatty-web-app/src/Assets/Chatty.png)
   
 Chatty is a real-time web chat application (similar to WhatsApp Web) that allows users to register, log in, and chat privately with other users.  
 
@@ -26,7 +28,7 @@ It focuses on clean architecture, high-quality backend logic, and proper client�
   
 The system is divided into two main layers:  
   
-🖥️ Backend — ASP.NET Core (C#)
+### 🖥️ Backend — ASP.NET Core (C#)
    
     Uses ASP.NET Web API for server logic  
     SignalR for real-time message delivery  
@@ -35,7 +37,7 @@ The system is divided into two main layers:
     DAL library (no ORM, no Entity Framework)  
     All queries handled via Stored Procedures  
   
-💻 Frontend — React  
+### 💻 Frontend — React  
   
    Built with React (JavaScript)
    Uses @microsoft/signalr for real-time communication
@@ -43,34 +45,35 @@ The system is divided into two main layers:
    Focus on clarity and usability rather than visual design
 
   
-🗄️ Database (SQL Server)  
-Main Tables:  
+### 🗄️ Database (SQL Server)  
+
+#### Main Tables:  
   
 - `Users` — (UserID, Username, Nickname, PasswordHash, FailedLoginAttemps, LockoutUntil)
 
 - `Messages` — (MessageID, SenderID, ReceiverID, Content, Timestamp, ParentMessageID)  
 
   
-Main Stored Procedures:  
+#### Main Stored Procedures:  
   
-- SignupUser — Signup a new user
+- `SignupUser` — Signup a new user
 
-- GetLoginDetailsForAuth — Authenticate a user
+- `GetLoginDetailsForAuth` — Authenticate a user
 
-- UpdateLoginFailure — Update number of failed attemps to enter
+- `UpdateLoginFailure` — Update number of failed attemps to enter
 
-- GetCachedMessages — Retrieve previous chat history between two users
+- `GetCachedMessages` — Retrieve previous chat history between two users
 
-- SendMessage — Send a new message and return it to update MessageID for reply functionallity
+- `SendMessage` — Send a new message and return it to update MessageID for reply functionallity
 
-- GetUsers — Get all users
+- `GetUsers` — Get all users
 
-- GetAverageMessageLengthPerHour — Generate hourly average message length report
+- `GetAverageMessageLengthPerHour` — Generate hourly average message length report
 
   
 ## Setup Instructions  
   
-🔹 Backend Setup  
+### 🔹 Backend Setup  
   
 Make sure .NET 6+ and SQL Server are installed.  
   
@@ -85,7 +88,7 @@ Required NuGet Packages:
 dotnet add package Microsoft.AspNetCore.SignalR  
 dotnet add package BCrypt.Net-Core  
   
-🔹 Frontend Setup  
+### 🔹 Frontend Setup  
   
 ```
 cd frontend/chatty-web-app  
