@@ -1,0 +1,36 @@
+/* UserList.css */
+
+.user-list {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.user-list .list-title {
+    padding: 15px 10px;
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #5780a1;
+    background-color: #d1e5ee;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+}
+
+.user-list .user-item {
+    font-size: 1.3rem;
+    color: #2b3a4b;
+    padding: 10px 15px;
+    border-bottom: 1px solid #c5cace;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.user-list .user-item:hover {
+    background-color: #f0f0f0;
+}
+
+.user-list .user-item.active {
+    background-color: #a9c1db;
+    font-weight: bold;
+}

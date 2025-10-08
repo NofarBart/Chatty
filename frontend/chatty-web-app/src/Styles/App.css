@@ -1,0 +1,91 @@
+/* App.css - Global Styles */
+.App {
+  display: block;
+  text-align: center;
+  min-height: 100vh;
+  background-color: #abcedb;
+  width: 100%;
+  box-sizing: border-box; 
+}
+
+.centered-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    flex-direction: column; 
+  }
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  color: #555;
+  font-weight: bold;
+  font-size: large;
+}
+
+button {
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    background: #687b94;
+    width: 100px;
+    height: 59px;
+    align-items: center;
+    border-radius: 1000px;
+    font-size: 19px;
+    font-weight: 700;
+    padding: .85em 4em;
+    border: none;
+    outline: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 150ms ease;
+}
+
+button:hover {
+  background-color: #21466e;
+}
+
+input[type="text"],
+input[type="password"] {
+  height: 50px;
+  width: 400px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  outline: none;
+  color: #797979;
+  font-size: 19px;
+  box-sizing: border-box;
+}
+
+.message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.link {
+  text-decoration: underline;
+  color: #21466e;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
