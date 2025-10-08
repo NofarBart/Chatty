@@ -8,19 +8,19 @@ It focuses on clean architecture, high-quality backend logic, and proper client�
   
 ## Features  
   
-Register — Create a new user with username, password, and nickname  
+- [x] Register — Create a new user with username, password, and nickname  
 
-Login — Secure user authentication using hashed passwords (BCrypt.Net) 
+- [x] Login — Secure user authentication using hashed passwords (BCrypt.Net) 
 
-Private Chat — Start new conversations or continue existing ones  
+- [x] Private Chat — Start new conversations or continue existing ones  
 
-Real-Time Messaging — Live message updates using SignalR  
+- [x] Real-Time Messaging — Live message updates using SignalR  
 
-Reply to Messages — Respond to a specific message in chat 
+- [x] Reply to Messages — Respond to a specific message in chat 
 
-Reports — SQL-based hourly report of average message length 
+- [x] Reports — SQL-based hourly report of average message length 
 
-Security — Encrypted passwords and stored procedures to prevent SQL injection (Locks user after 3 trails for 5 minutes)  
+- [x] Security — Encrypted passwords and stored procedures to prevent SQL injection (Locks user after 3 trails for 5 minutes)  
   
 ## Architecture Overview  
   
@@ -37,38 +37,35 @@ The system is divided into two main layers:
   
 💻 Frontend — React  
   
-Built with React (JavaScript)
-
-Uses @microsoft/signalr for real-time communication
-
-Functional, responsive layout with CSS
-
-Focus on clarity and usability rather than visual design
+   Built with React (JavaScript)
+   Uses @microsoft/signalr for real-time communication
+   Functional, responsive layout with CSS
+   Focus on clarity and usability rather than visual design
 
   
 🗄️ Database (SQL Server)  
 Main Tables:  
   
-Users — (UserID, Username, Nickname, PasswordHash, FailedLoginAttemps, LockoutUntil)
+- `Users` — (UserID, Username, Nickname, PasswordHash, FailedLoginAttemps, LockoutUntil)
 
-Messages — (MessageID, SenderID, ReceiverID, Content, Timestamp, ParentMessageID)  
+- `Messages` — (MessageID, SenderID, ReceiverID, Content, Timestamp, ParentMessageID)  
 
   
 Main Stored Procedures:  
   
-SignupUser — Signup a new user
+- SignupUser — Signup a new user
 
-GetLoginDetailsForAuth — Authenticate a user
+- GetLoginDetailsForAuth — Authenticate a user
 
-UpdateLoginFailure — Update number of failed attemps to enter
+- UpdateLoginFailure — Update number of failed attemps to enter
 
-GetCachedMessages — Retrieve previous chat history between two users
+- GetCachedMessages — Retrieve previous chat history between two users
 
-SendMessage — Send a new message and return it to update MessageID for reply functionallity
+- SendMessage — Send a new message and return it to update MessageID for reply functionallity
 
-GetUsers — Get all users
+- GetUsers — Get all users
 
-GetAverageMessageLengthPerHour — Generate hourly average message length report
+- GetAverageMessageLengthPerHour — Generate hourly average message length report
 
   
 ## Setup Instructions  
@@ -99,7 +96,8 @@ npm start
 > (The server will typically run at https://localhost:7105)  
   
 ## Project Structure  
-  
+
+```
 Chatty/  
 ├── backend/  
 |   └── Chatty.Api/  
@@ -122,4 +120,4 @@ Chatty/
 │       └── package.json  
 │  
 └── README.md  
-
+```
